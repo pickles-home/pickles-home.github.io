@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://pickles-home.github.io/</id>
+  <title type="text">pickles</title>
+  <subtitle type="text">blogs</subtitle>
+  <updated>2026-12-02T16:22:18.943Z</updated>
+  <author><name>pickles</name></author>
+  <link rel="alternate" href="https://pickles-home.github.io/"/>
+  <link rel="self" href="https://pickles-home.github.io/atom.xml"/>
+  <generator uri="https://github.com/CuteLeaf/Firefly">pickles v6.17.0</generator>
+
+</feed>

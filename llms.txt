@@ -1,0 +1,16 @@
+﻿# pickles
+> pickles的个人博客
+
+## Key Pages
+- [主页](https://pickles-home.github.io/)
+- [归档](https://pickles-home.github.io/archive/)
+- [关于我](https://pickles-home.github.io/about/)
+- [友链](https://pickles-home.github.io/friends/): 这里是我的朋友们，欢迎互相访问交流
+- [留言](https://pickles-home.github.io/guestbook/): 欢迎在这里留下你的足迹，分享你的想法和建议
+- [动态](https://pickles-home.github.io/dynamic/): 随手记下此刻的想法与日常。
+- [项目](https://pickles-home.github.io/projects/): 这里展示我开发过的项目
+- [相册](https://pickles-home.github.io/gallery/): 记录生活中的美好瞬间
+- [书签导航](https://pickles-home.github.io/booknav/): 收藏一些好用的网站，按分类整理
+- [打赏](https://pickles-home.github.io/sponsor/): 如果我的内容对你有帮助，欢迎通过以下方式打赏我，你的支持是我持续创作的动力！
+
+## Recent Posts

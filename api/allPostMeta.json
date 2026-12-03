@@ -1,1 +1,1 @@
-[]
+[{"id":"rc4-tracerpid","title":"涉及 TracerPid 反调试的程序逆向分析","description":"一道 Linux 逆向题的分析过程，涉及标准 RC4 加密、基于 /proc/self/status 的静默反调试。","published":1796256000000,"publishedDate":"2026-12-03","category":"逆向","password":false}]

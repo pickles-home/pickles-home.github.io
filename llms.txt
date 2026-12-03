@@ -14,4 +14,4 @@
 - [打赏](https://pickles-home.github.io/sponsor/): 如果我的内容对你有帮助，欢迎通过以下方式打赏我，你的支持是我持续创作的动力！
 
 ## Recent Posts
-- [涉及 TracerPid 反调试的程序逆向分析](https://pickles-home.github.io/posts/rc4-tracerpid/): 一道 Linux 逆向题的分析过程，涉及标准 RC4 加密、基于 /proc/self/status 的静默反调试。
+- [涉及 TracerPid 反调试的程序逆向分析](https://pickles-home.github.io/posts/rc4-tracerpid20261203/): 一道 Linux 逆向题的分析过程，涉及标准 RC4 加密、基于 /proc/self/status 的静默反调试。

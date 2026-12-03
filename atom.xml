@@ -9,12 +9,12 @@
   <link rel="self" href="https://pickles-home.github.io/atom.xml"/>
   <generator uri="https://github.com/CuteLeaf/Firefly">pickles v6.17.0</generator>
     <entry>
-      <id>https://pickles-home.github.io/posts/rc4-tracerpid/</id>
+      <id>https://pickles-home.github.io/posts/rc4-tracerpid20261203/</id>
       <title type="text">涉及 TracerPid 反调试的程序逆向分析</title>
       <published>2026-12-03T00:00:00.000Z</published>
       <updated>2026-12-03T00:00:00.000Z</updated>
       <author><name>pickles</name></author>
-      <link rel="alternate" href="https://pickles-home.github.io/posts/rc4-tracerpid/"/>
+      <link rel="alternate" href="https://pickles-home.github.io/posts/rc4-tracerpid20261203/"/>
       <summary type="text">一道 Linux 逆向题的分析过程，涉及标准 RC4 加密、基于 /proc/self/status 的静默反调试。</summary>
       <content type="html"><![CDATA[<section><h2>初步分析<a href="#初步分析"><span>#</span></a></h2><p>先用DIE检查基础信息，发现无壳，那就直接用ida打开，并定位到main函数。审查代码后发现，代码逻辑为输入38位字符串后，经过标准RC4加密，并将密文与标准密文比较，若一样则输出正确信息。而同一段明文连续经过两次相同的标准RC4加密后不会有任何改变，那么就可以利用这个性质来解题。</p></section>
 <section><h2>定位密钥<a href="#定位密钥"><span>#</span></a></h2><p>标准密文已经硬编码在程序内了，只缺密钥。查看密钥的交叉引用，发现只在main函数中调用了该密钥。</p><p></p><figure><img alt="密钥的交叉引用" title="密钥的交叉引用" loading="lazy" width="591" height="177" src="/_astro/p1.DEKj2_lM_Z23Af6.webp" /><figcaption>密钥的交叉引用</figcaption></figure><p></p><p>跳转到第一处瞧瞧。</p><p></p><figure><img alt="密钥的修改" title="密钥的修改" loading="lazy" width="1195" height="463" src="/_astro/p2.C_30ciSz_BWAIe.webp" /><figcaption>密钥的修改</figcaption></figure><p></p><p>发现经过一系列算数运算后得到密钥，于是我们就可以在密钥生成后，下断点获取密钥，然后将密文和密钥都输入到解密脚本中来获取明文（方法一），或者在动调过程中，直接将输入的字符串改成密文，最后输出的就是明文。然而无论哪种方法最后输出的都是一堆乱码，说明中间有环节出错了。</p></section>
